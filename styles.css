@@ -1,2 +1,44 @@
 
 /* Your CSS Code here. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container-fluid {
+  padding: 5px 3%;
+}
+
+h5 {
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+.btn {
+  font-size: 12px;
+  padding: 5px 10px;
+}
+
+#button-3 {
+  padding: 7px 12px;
+}
+
+#button-4 {
+  padding: 4px 8px;
+}
+
+#button-5 {
+  display: block;
+  width: 100%;
+  margin: 3px 0;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+#button-6 {
+  opacity: 0.7;
+}
+
+#button-8 {
+  text-decoration: underline;
+}
